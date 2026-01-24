@@ -36,3 +36,7 @@ Recull de recursos per aprendre els fonaments del desenvolupament web, incloent 
 - [José Luis González: CDesarrollo Web en Entorno Servidor- 02- Desarrollo Servicios web en JVM](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-02-2025-2026)
 - [José Luis González: CDesarrollo Web en Entorno Servidor- 03- Spring Boot y Pebble](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-03-2025-2026)
 - [José Luis González: CDesarrollo Web en Entorno Servidor- 04- Desarrollo de servicios web en .NET](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-04-2025-2026)
+
+## LARAVEL/PHP
+
+- [Fundamentos basicos de laraverl i php](https://laravel.com/learn)
