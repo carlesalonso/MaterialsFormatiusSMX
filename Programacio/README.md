@@ -17,16 +17,6 @@ Recull de recursos per aprendre els fonaments dels llenguatges de programació m
 - [W3Schools: Java Tutorial](https://www.w3schools.com/java/)
 - [Java Programming; MOOC](https://java-programming.mooc.fi/)
 
-## JavaScript ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-- [Microsoft Learn: JavaScript for absolute beginners](https://learn.microsoft.com/en-us/shows/javascript-fundamentals-development-for-absolute-beginners/)
-- [MDN Web Docs: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-- [W3Schools: JavaScript Tutorial](https://www.w3schools.com/js/)
-- [Eloquent JavaScript](https://eloquentjavascript.net/)
-- [Learn JavaScript online](https://learnjavascript.online/)
-- [Netacad (Cisco): JavaScript Essentials 1 (registro gratuito)](https://www.netacad.com/es/courses/javascript-essentials-1?courseLang=en-US)
-- [Netacad (Cisco): JavaScript Essentials 2 (registro gratuito)](https://www.netacad.com/es/courses/javascript-essentials-2?courseLang=en-US)
-
 ## C\# ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
 
 - [Microsoft Learn: C# for absolute beginners](https://learn.microsoft.com/en-us/shows/csharp-fundamentals-for-absolute-beginners/)

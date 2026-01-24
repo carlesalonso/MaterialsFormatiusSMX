@@ -20,3 +20,4 @@ Recull de recursos per aprendre els fonaments dels sistemes operatius, incloent 
 
 - [PowerShell Scripting Tutorial for Beginners - Guru99](https://www.guru99.com/powershell-tutorial.html)
 - [PowerShell Documentation - Microsoft Docs](https://learn.microsoft.com/en-us/powershell/scripting/overview?view=powershell-7.3)
+- [Carlos Alonso-Martinez-Introducció a PowerShell](https://github.com/carlesalonso/Intro_PowerShell)

@@ -19,3 +19,20 @@ Recull de recursos per aprendre els fonaments del desenvolupament web, incloent 
 
 - [Fundamentos de UI/UX - Interaction Design Foundation](https://www.interaction-design.org/literature/topics/ui-ux)
 - [Adobe XD Ideas - UX Design Articles](https://xd.adobe.com/ideas/)
+
+## JavaScript ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+- [Microsoft Learn: JavaScript for absolute beginners](https://learn.microsoft.com/en-us/shows/javascript-fundamentals-development-for-absolute-beginners/)
+- [MDN Web Docs: JavaScript Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+- [W3Schools: JavaScript Tutorial](https://www.w3schools.com/js/)
+- [Eloquent JavaScript](https://eloquentjavascript.net/)
+- [Learn JavaScript online](https://learnjavascript.online/)
+- [Netacad (Cisco): JavaScript Essentials 1 (registro gratuito)](https://www.netacad.com/es/courses/javascript-essentials-1?courseLang=en-US)
+- [Netacad (Cisco): JavaScript Essentials 2 (registro gratuito)](https://www.netacad.com/es/courses/javascript-essentials-2?courseLang=en-US)
+
+## Desenvolupament Web Entorn Servidor (backend)
+
+- [José Luis González: CDesarrollo Web en Entorno Servidor- 01-Introducción](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-01-2025-2026)
+- [José Luis González: CDesarrollo Web en Entorno Servidor- 02- Desarrollo Servicios web en JVM](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-02-2025-2026)
+- [José Luis González: CDesarrollo Web en Entorno Servidor- 03- Spring Boot y Pebble](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-03-2025-2026)
+- [José Luis González: CDesarrollo Web en Entorno Servidor- 04- Desarrollo de servicios web en .NET](https://github.com/joseluisgs/DesarrolloWebEntornosServidor-04-2025-2026)
